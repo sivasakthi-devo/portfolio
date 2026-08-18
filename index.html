@@ -1,107 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="SIVASAKTHI M - Electronics and Communication Engineering Student Portfolio">
-
-    <title>SIVASAKTHI M | Portfolio</title>
+    <title>SIVASAKTHI M | ECE Student Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= NAVIGATION ================= -->
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
 
-    <nav class="navbar">
+            <a href="#home" class="logo">
+                SIVA<span>SAKTHI</span>
+            </a>
 
-        <a href="#home" class="logo">
-            SIVA<span>SAKTHI</span>
-        </a>
+            <button class="menu-btn" id="menuBtn">☰</button>
 
-        <div class="nav-right">
-
-            <div class="menu" id="menu">
-
+            <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
-
                 <a href="#about">About</a>
-
                 <a href="#skills">Skills</a>
-
                 <a href="#projects">Projects</a>
-
                 <a href="#contact">Contact</a>
-
             </div>
 
-            <!-- Theme Button -->
+            <button class="theme-btn" id="themeBtn">☀</button>
 
-            <button id="theme-toggle"
-                    class="theme-button"
-                    aria-label="Toggle dark and light mode">
-
-                ☀️
-
-            </button>
-
-            <!-- Mobile Menu Button -->
-
-            <button id="menu-toggle"
-                    class="menu-button"
-                    aria-label="Open navigation menu">
-
-                ☰
-
-            </button>
-
-        </div>
-
-    </nav>
+        </nav>
+    </header>
 
 
-    <!-- ================= HOME ================= -->
-
+    <!-- Home -->
     <section id="home" class="hero">
 
-        <div class="hero-text reveal">
+        <div class="hero-content">
 
-            <p class="small-text">
-                HELLO, I AM
-            </p>
+            <p class="intro">HELLO, I AM</p>
 
-            <h1>
-                SIVASAKTHI M
-            </h1>
+            <h1>SIVASAKTHI M</h1>
 
             <h2>
-                Electronics and Communication Engineering
+                Electronics and Communication Engineering Student
             </h2>
 
-            <p class="hero-description">
-
-                Electronics and Communication Engineering
-                student with knowledge of Core Java,
-                Object-Oriented Programming, HTML, CSS,
-                and JavaScript, with a strong interest
-                in technology and software development.
-
+            <p class="hero-text">
+                A passionate ECE student interested in web development,
+                programming and modern technologies. Currently building
+                my skills in Core Java, OOP, HTML, CSS and JavaScript.
             </p>
 
             <div class="hero-buttons">
 
-                <a href="#projects" class="button">
+                <a href="#projects" class="btn">
                     View Projects
                 </a>
 
-                <a href="#contact"
-                   class="button button-outline">
+                <a href="#contact" class="btn outline">
                     Contact Me
                 </a>
 
@@ -110,61 +69,45 @@
         </div>
 
 
-        <!-- Profile Photo -->
+        <div class="profile-area">
 
-        <div class="photo reveal">
+            <div class="profile-circle">
 
-            <img src="profile.jpg"
-                 alt="SIVASAKTHI M Profile Photo">
+                <img src="profile.jpg"
+                     alt="SIVASAKTHI M">
+
+            </div>
 
         </div>
 
     </section>
 
 
-    <!-- ================= ABOUT ================= -->
+    <!-- About -->
+    <section id="about" class="section about">
 
-    <section id="about" class="about">
+        <p class="section-number">01. ABOUT ME</p>
 
-        <div class="reveal">
+        <h2 class="section-title">Who I Am</h2>
 
-            <p class="section-number">
-                01. ABOUT ME
-            </p>
-
-            <h2 class="heading">
-                Who I Am
-            </h2>
-
-        </div>
-
-        <div class="about-content reveal">
+        <div class="about-card">
 
             <p>
-
-                I am <strong>SIVASAKTHI M</strong>,
-                currently pursuing my third year of
-                B.E. Electronics and Communication
-                Engineering at J.J. College of
-                Engineering and Technology.
-
+                I am <strong>SIVASAKTHI M</strong>, currently pursuing
+                my third year of B.E. Electronics and Communication
+                Engineering at J.J. College of Engineering and Technology.
             </p>
 
             <p>
-
-                I completed my higher secondary
-                education at St. Antony's Higher
-                Secondary School.
-
+                I am interested in web development and programming.
+                I am continuously improving my technical skills by
+                working on practical projects and learning modern
+                development technologies.
             </p>
 
             <p>
-
-                I am passionate about technology,
-                web development and software
-                development, and aspire to become
-                a skilled Full-Stack Developer.
-
+                My goal is to build strong technical knowledge and
+                become a skilled software and full-stack developer.
             </p>
 
         </div>
@@ -172,427 +115,83 @@
     </section>
 
 
-    <!-- ================= SKILLS ================= -->
+    <!-- Skills -->
+    <section id="skills" class="section skills">
 
-    <section id="skills" class="skills">
+        <p class="section-number">02. MY SKILLS</p>
 
-        <div class="reveal">
+        <h2 class="section-title">Technical Skills</h2>
 
-            <p class="section-number">
-                02. MY SKILLS
-            </p>
-
-            <h2 class="heading">
-                Technical Skills
-            </h2>
-
-            <p class="section-text">
-
-                Technologies and programming concepts
-                I am currently learning and developing.
-
-            </p>
-
-        </div>
-
-
-        <div class="skill-container">
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    ☕
-                </div>
-
-                <h3>
-                    Core Java
-                </h3>
-
-                <p>
-                    Java fundamentals, variables,
-                    loops, methods, arrays and
-                    basic programming.
-                </p>
-
-            </div>
-
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    🧩
-                </div>
-
-                <h3>
-                    OOP Concepts
-                </h3>
-
-                <p>
-                    Classes, objects, inheritance,
-                    polymorphism, encapsulation
-                    and abstraction.
-                </p>
-
-            </div>
-
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    🌐
-                </div>
-
-                <h3>
-                    HTML
-                </h3>
-
-                <p>
-                    Creating structured and
-                    semantic web pages using
-                    HTML.
-                </p>
-
-            </div>
-
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    🎨
-                </div>
-
-                <h3>
-                    CSS
-                </h3>
-
-                <p>
-                    Designing responsive websites
-                    using layouts, colors,
-                    spacing and styling.
-                </p>
-
-            </div>
-
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    ⚡
-                </div>
-
-                <h3>
-                    JavaScript
-                </h3>
-
-                <p>
-                    Adding interactive features,
-                    validation, navigation and
-                    dynamic website behavior.
-                </p>
-
-            </div>
-
-
-            <div class="skill-box reveal">
-
-                <div class="skill-icon">
-                    🚀
-                </div>
-
-                <h3>
-                    Full-Stack Development
-                </h3>
-
-                <p>
-                    Learning modern frontend and
-                    backend development technologies.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects" class="projects">
-
-        <div class="reveal">
-
-            <p class="section-number">
-                03. PROJECTS
-            </p>
-
-            <h2 class="heading">
-                My Projects
-            </h2>
-
-        </div>
-
-
-        <div class="project-container">
-
-            <div class="project-box reveal">
-
-                <p class="project-number">
-                    PROJECT 01
-                </p>
-
-                <h3>
-                    Banking Management System
-                </h3>
-
-                <p>
-
-                    An individual project developed
-                    using Core Java and Object-Oriented
-                    Programming concepts to manage
-                    basic banking operations.
-
-                </p>
-
-                <div class="tags">
-
-                    <span>Java</span>
-                    <span>OOP</span>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-box reveal">
-
-                <p class="project-number">
-                    PROJECT 02
-                </p>
-
-                <h3>
-                    Blood Donor Management System
-                </h3>
-
-                <p>
-
-                    An individual project developed
-                    using Core Java and OOP concepts
-                    for managing basic blood donor
-                    information.
-
-                </p>
-
-                <div class="tags">
-
-                    <span>Java</span>
-                    <span>OOP</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section id="contact" class="contact">
-
-        <div class="reveal">
-
-            <p class="section-number">
-                04. CONTACT
-            </p>
-
-            <h2 class="heading">
-                Let's Connect
-            </h2>
-
-            <p class="contact-text">
-
-                Feel free to contact me for
-                opportunities, collaborations
-                and professional connections.
-
-            </p>
-
-        </div>
-
-
-        <!-- Contact Form -->
-
-        <form id="contact-form"
-              class="contact-form reveal"
-              novalidate>
-
-            <div class="form-group">
-
-                <label for="name">
-                    Name
-                </label>
-
-                <input type="text"
-                       id="name"
-                       placeholder="Enter your name">
-
-                <small id="name-error"></small>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="email">
-                    Email
-                </label>
-
-                <input type="email"
-                       id="email"
-                       placeholder="Enter your email">
-
-                <small id="email-error"></small>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="message">
-                    Message
-                </label>
-
-                <textarea id="message"
-                          rows="5"
-                          placeholder="Enter your message"></textarea>
-
-                <small id="message-error"></small>
-
-            </div>
-
-
-            <button type="submit"
-                    class="button submit-button">
-
-                Send Message
-
-            </button>
-
-            <p id="form-success"></p>
-
-        </form>
-
-
-        <!-- Contact Details -->
-
-        <div class="contact-details reveal">
-
-            <a class="contact-card"
-               href="mailto:siva76543267@gmail.com">
-
-                <div class="contact-icon">
-                    ✉
-                </div>
-
-                <h3>
-                    Gmail
-                </h3>
-
-                <p>
-                    siva76543267@gmail.com
-                </p>
-
-            </a>
-
-
-            <a class="contact-card"
-               href="tel:9976102935">
-
-                <div class="contact-icon">
-                    ☎
-                </div>
-
-                <h3>
-                    Mobile
-                </h3>
-
-                <p>
-                    9976102935
-                </p>
-
-            </a>
-
-
-            <a class="contact-card"
-               href="https://github.com/sivasakthi-devo"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <div class="contact-icon">
-                    ◉
-                </div>
-
-                <h3>
-                    GitHub
-                </h3>
-
-                <p>
-                    github.com/sivasakthi-devo
-                </p>
-
-            </a>
-
-
-            <a class="contact-card"
-               href="https://www.linkedin.com/in/sivasakthi-m-20735a3a8"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <div class="contact-icon">
-                    in
-                </div>
-
-                <h3>
-                    LinkedIn
-                </h3>
-
-                <p>
-                    Visit My LinkedIn Profile
-                </p>
-
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <h2>
-            SIVA<span>SAKTHI</span>
-        </h2>
-
-        <p>
-            Electronics and Communication Engineering |
-            Aspiring Full-Stack Developer
+        <p class="section-description">
+            Technologies and concepts I am currently learning.
         </p>
 
-        <small>
-            © 2026 SIVASAKTHI M.
-            All Rights Reserved.
-        </small>
 
-    </footer>
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span class="skill-icon">☕</span>
+                <h3>Core Java</h3>
+                <p>
+                    Java fundamentals, variables, loops,
+                    arrays, methods and problem solving.
+                </p>
+            </div>
 
 
-    <!-- JavaScript -->
+            <div class="skill-card">
+                <span class="skill-icon">◆</span>
+                <h3>OOP Concepts</h3>
+                <p>
+                    Classes, objects, inheritance,
+                    polymorphism, abstraction and encapsulation.
+                </p>
+            </div>
 
-    <script src="script.js"></script>
 
-</body>
+            <div class="skill-card">
+                <span class="skill-icon">HTML</span>
+                <h3>HTML</h3>
+                <p>
+                    Creating structured and semantic
+                    web pages using HTML.
+                </p>
+            </div>
 
-</html>
+
+            <div class="skill-card">
+                <span class="skill-icon">CSS</span>
+                <h3>CSS</h3>
+                <p>
+                    Designing responsive layouts,
+                    styling, spacing and animations.
+                </p>
+            </div>
+
+
+            <div class="skill-card">
+                <span class="skill-icon">JS</span>
+                <h3>JavaScript</h3>
+                <p>
+                    Learning JavaScript basics and
+                    adding interactive web features.
+                </p>
+            </div>
+
+
+            <div class="skill-card">
+                <span class="skill-icon">WEB</span>
+                <h3>Web Development</h3>
+                <p>
+                    Building responsive and
+                    user-friendly websites.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section projects">
