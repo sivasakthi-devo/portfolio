@@ -44,16 +44,12 @@ a {
 
     position: sticky;
     top: 0;
-
     z-index: 1000;
 
     backdrop-filter: blur(12px);
 
     border-bottom: 1px solid #1e293b;
 }
-
-
-/* Logo */
 
 .logo {
     color: white;
@@ -66,9 +62,6 @@ a {
     color: #22d3ee;
 }
 
-
-/* Menu */
-
 .menu {
     display: flex;
     align-items: center;
@@ -79,7 +72,6 @@ a {
     color: #cbd5e1;
     font-size: 15px;
     font-weight: bold;
-
     transition: 0.3s ease;
 }
 
@@ -87,9 +79,6 @@ a {
     color: #22d3ee;
     transform: translateY(-2px);
 }
-
-
-/* Mobile menu checkbox */
 
 #menu-toggle {
     display: none;
@@ -104,7 +93,7 @@ a {
 
 
 /* =====================================================
-   HERO SECTION
+   HERO
 ===================================================== */
 
 .hero {
@@ -126,74 +115,52 @@ a {
         );
 }
 
-
-/* Hero text */
-
 .hero-text {
     max-width: 620px;
 }
 
 .small-text {
     color: #22d3ee;
-
     font-size: 14px;
     font-weight: bold;
-
     letter-spacing: 4px;
-
     margin-bottom: 10px;
 }
 
 .hero h1 {
     color: white;
-
     font-size: clamp(42px, 6vw, 64px);
-
     line-height: 1.1;
 }
 
 .hero h2 {
     color: #38bdf8;
-
     font-size: clamp(22px, 3vw, 30px);
-
     margin: 15px 0 20px;
 }
 
 .hero-description {
     color: #cbd5e1;
-
     font-size: 18px;
-
     max-width: 600px;
 }
 
-
-/* Hero buttons */
-
 .hero-buttons {
     display: flex;
-
     align-items: center;
-
     gap: 15px;
-
     margin-top: 30px;
-
     flex-wrap: wrap;
 }
 
 .button {
     display: inline-block;
-
     padding: 13px 25px;
 
     background: #22d3ee;
-
     color: #07111f;
 
     font-weight: bold;
-
     border-radius: 8px;
 
     transition: 0.3s ease;
@@ -209,15 +176,12 @@ a {
 
 .button-outline {
     background: transparent;
-
     color: #22d3ee;
-
     border: 2px solid #22d3ee;
 }
 
 .button-outline:hover {
     background: #22d3ee;
-
     color: #07111f;
 }
 
@@ -231,11 +195,9 @@ a {
     height: 300px;
 
     flex-shrink: 0;
-
     overflow: hidden;
 
     border-radius: 50%;
-
     border: 7px solid #22d3ee;
 
     box-shadow:
@@ -256,13 +218,12 @@ a {
 .photo img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
 }
 
 
 /* =====================================================
-   COMMON SECTION STYLING
+   COMMON SECTION
 ===================================================== */
 
 section {
@@ -275,7 +236,6 @@ section {
     text-align: center;
 
     font-size: 13px;
-
     font-weight: bold;
 
     letter-spacing: 4px;
@@ -316,7 +276,6 @@ section {
     max-width: 850px;
 
     margin: auto;
-
     padding: 40px;
 
     background: #172033;
@@ -330,13 +289,11 @@ section {
 
 .about-content:hover {
     border-color: #22d3ee;
-
     transform: translateY(-4px);
 }
 
 .about-content p {
     color: #cbd5e1;
-
     margin-bottom: 20px;
 }
 
@@ -356,9 +313,6 @@ section {
 .skills {
     background: #0b1120;
 }
-
-
-/* CSS GRID */
 
 .skill-container {
     max-width: 1100px;
@@ -407,9 +361,6 @@ section {
         rgba(0, 0, 0, 0.25);
 }
 
-
-/* Skill icon */
-
 .skill-icon {
     width: 55px;
     height: 55px;
@@ -432,13 +383,11 @@ section {
 
 .skill-box h3 {
     color: #22d3ee;
-
     margin-bottom: 12px;
 }
 
 .skill-box p {
     color: #94a3b8;
-
     font-size: 15px;
 }
 
@@ -450,9 +399,6 @@ section {
 .projects {
     background: #111827;
 }
-
-
-/* CSS GRID */
 
 .project-container {
     max-width: 1000px;
@@ -511,9 +457,6 @@ section {
     color: #94a3b8;
 }
 
-
-/* Project tags */
-
 .tags {
     margin-top: 25px;
 }
@@ -545,7 +488,6 @@ section {
 
 .contact {
     background: #0b1120;
-
     text-align: center;
 }
 
@@ -556,9 +498,6 @@ section {
 
     color: #94a3b8;
 }
-
-
-/* CSS GRID */
 
 .contact-details {
     max-width: 1000px;
@@ -629,13 +568,11 @@ section {
 
 .contact-card h3 {
     color: #22d3ee;
-
     margin-bottom: 8px;
 }
 
 .contact-card p {
     color: #cbd5e1;
-
     overflow-wrap: anywhere;
 }
 
@@ -664,7 +601,6 @@ footer h2 span {
 
 footer p {
     color: #64748b;
-
     margin: 10px;
 }
 
@@ -674,7 +610,7 @@ footer small {
 
 
 /* =====================================================
-   TABLET RESPONSIVE DESIGN
+   TABLET
 ===================================================== */
 
 @media (max-width: 1000px) {
@@ -685,9 +621,7 @@ footer small {
 
     .hero {
         gap: 50px;
-
-        padding:
-            70px 5%;
+        padding: 70px 5%;
     }
 
     .photo {
@@ -701,25 +635,21 @@ footer small {
     }
 
     section {
-        padding:
-            75px 5%;
+        padding: 75px 5%;
     }
 }
 
 
 /* =====================================================
-   MOBILE RESPONSIVE DESIGN
+   MOBILE
 ===================================================== */
 
 @media (max-width: 700px) {
 
-    /* Navigation */
-
     .navbar {
         min-height: 70px;
 
-        padding:
-            15px 20px;
+        padding: 15px 20px;
 
         flex-wrap: wrap;
     }
@@ -762,8 +692,7 @@ footer small {
 
         gap: 45px;
 
-        padding:
-            70px 20px;
+        padding: 70px 20px;
     }
 
     .hero-text {
@@ -795,8 +724,7 @@ footer small {
     /* Sections */
 
     section {
-        padding:
-            70px 20px;
+        padding: 70px 20px;
     }
 
     .heading {
@@ -819,7 +747,6 @@ footer small {
 
     .skill-box {
         min-height: auto;
-
         padding: 30px 25px;
     }
 
@@ -884,7 +811,6 @@ footer small {
 
     .button {
         width: 100%;
-
         text-align: center;
     }
 
